@@ -8,7 +8,7 @@ To fit my use case, I needed a single project to talk to Magnum Energy's device'
 
 This allows remote monitoring and control of my off grid home remotely.
 
-This implementation is for personal use and uploaded for educational purposes only.  See each originating project's licenses where approprate.
+This implementation is for personal use and uploaded for educational purposes only.  See each originating project's licenses where appropriate.
 ***
 ## Table Of Contents
 * [Prerequisites](Prerequisites)
