@@ -11,10 +11,10 @@ This allows remote monitoring and control of my off grid home remotely.
 This implementation is for personal use and uploaded for educational purposes only.  See each originating project's licenses where approprate.
 ***
 ## Table Of Contents
-* [Prerequisites](prerequisites.md)
-* [Installation](installation.md)
-* [Usage](usage.md)
-* [Command-line Arguments](command-line-args.md)
+* [Prerequisites](Prerequisites)
+* [Installation](Installation)
+* [Usage](Usage)
+* [Command-line Arguments](Command-line-Arguments)
 
 [![GitHub License](https://img.shields.io/github/license/RaggedPi/PowerPi?style=plastic&logo=github)](https://github.com/RaggedPi/PowerPi/LICENSE)
 [![GitHub release (latest SemVer)](https://img.shields.io/github/v/release/RaggedPi/PowerPi?include_prereleases&style=plastic&logo=github)](https://github.com/RaggedPi/PowerPi/releases)
