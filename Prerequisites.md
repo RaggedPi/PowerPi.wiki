@@ -1,6 +1,6 @@
 PowerPi Wiki
 ============
-##Prerequisites
+## Prerequisites
 <b>PowerPi</b> requires [pymagnum](http://pypi.org/project/pymagnum/) to communicate with a Magnum Energy Inverter System.
 
 ```
